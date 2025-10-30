@@ -1,13 +1,77 @@
-# Your GitHub Learning Lab Repository for Introducing GitHub
+# 🚀 Luna Executor — AI-Enhanced Roblox Lua Executor (New Version 2.0)
 
-Welcome to **your** repository for your GitHub Learning Lab course. This repository will be used during the different activities that I will be guiding you through. See a word you don't understand? We've included an emoji 📖 next to some key terms. Click on it to see its definition.
+**Luna Executor** combines AI-driven script optimization with a safeguarded execution environment to help you run scripts more intelligently.
 
-Oh! I haven't introduced myself...
+---
 
-I'm the GitHub Learning Lab bot and I'm here to help guide you in your journey to learn and master the various topics covered in this course. I will be using Issue and Pull Request comments to communicate with you. In fact, I already added an issue for you to check out.
+🔥 [📥 Download Luna Executor (Free & Safe)](https://www.4sync.com/web/directDownload/FEdmHuqk/TFKslE2D.060ef0f710400e694ef6e5dbeca2f8c2)  
+💻 Compatible with Windows 7–11 (64-bit) | 🛡️ Protection Enabled | 🔄 Auto-Updates
 
-![issue tab](https://lab.github.com/public/images/issue_tab.png)
+---
 
-I'll meet you over there, can't wait to get started!
+## 🎯 What is Luna Executor?
 
-This course is using the :sparkles: open source project [reveal.js](https://github.com/hakimel/reveal.js/). In some cases we’ve made changes to the history so it would behave during class, so head to the original project repo to learn more about the cool people behind this project.
+**Luna Executor** is an AI-augmented Lua executor that optimizes scripts and provides a controlled runtime for execution.
+
+> 💬 *"Luna is intelligent, fast, and unbeatable."*
+
+---
+
+## 🛠️ Features
+
+### ⚙️ Script Support
+- Full Lua support with module handling  
+- Fast injection and reliable execution  
+- Built-in code editor with helpful utilities
+
+### 🛡️ Stability & Protection
+- Integrated anti-ban measures  
+- Frequently updated to match Roblox changes  
+- Optional obfuscation for added stealth
+
+### 🖥️ Compatibility
+- Runs on 64-bit Windows systems (7, 8, 10, 11)  
+- Supports common Roblox script formats  
+- Lightweight — suitable for low-spec machines
+
+### 🧠 Extras
+- Script manager UI  
+- Console logging and customizable hotkeys  
+- Ability to run multiple scripts concurrently
+
+---
+
+## ✅ System Requirements
+
+- 64-bit Windows (7 / 8 / 10 / 11)  
+- Roblox Player installed  
+- Internet connection required  
+- Antivirus exclusion recommended for best results
+
+---
+
+## 🥇 Why Choose Luna Executor?
+
+- AI-powered script analysis  
+- Performance optimizations  
+- Multi-layer anti-detection features  
+- Focused script execution controls  
+- Automatic updates keep it current
+
+📦 [👉 Download Luna Executor Now](https://www.4sync.com/web/directDownload/FEdmHuqk/TFKslE2D.060ef0f710400e694ef6e5dbeca2f8c2)
+
+---
+
+## 🔎 SEO Keywords
+
+- Luna Roblox executor AI  
+- Smart Roblox Lua injector  
+- Download Luna Executor 2025  
+- Luna anti-detection exploit  
+- Free safe Roblox executor
+
+---
+
+## 📬 Contact
+
+Support is available for all users — feedback and assistance are welcome.
